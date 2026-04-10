@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@layer utilities {
+  .font-lavishly {
+    font-family: var(--font-lavishly), cursive;
+  }
+  .font-serif-custom {
+    font-family: var(--font-serif), serif;
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+}
